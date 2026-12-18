@@ -8,6 +8,14 @@
 
 Zena is an operating system built with **bootc**. It is immutable and container‑native, designed for reproducibility, developer productivity, and a responsive desktop experience. Zena ships with `systemd-homed` for secure, portable home directories and a **Cachy kernel** compiled with Link‑Time Optimization (LTO) for improved performance.
 
+**Status: Currently on Hiatus**
+
+The project is currently on hiatus while I assess its future direction. It is no longer my primary Linux distribution, and due to other commitments, I currently lack the time to properly maintain, develop, and address issues.
+
+I'm currently looking for someone interested in taking over maintenance and helping keep the project alive.
+
+If you're interested in becoming a maintainer or contributing to the project's future, feel free to reach out!
+
 ---
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e07900a3-0b7a-4ec4-90cc-f5452eb53279" />
