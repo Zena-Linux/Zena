@@ -1,10 +1,10 @@
 {
   "default": {
     "image": "zena",
-    "download_url": "https://storage.to/KsqrK6L8S"
+    "download_url": "https://storage.to/rASK9HoGi"
   },
   "nvidia": {
     "image": "zena-nvidia",
-    "download_url": "https://storage.to/nEhFjY5R6"
+    "download_url": "https://storage.to/UCbN7pHsI"
   }
 }
